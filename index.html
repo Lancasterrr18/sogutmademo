@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- KESİNLİKLE INDEXLENMEYE AÇIK - SEO OPTİMİZASYONU -->
+    <title>Zero Soğutma | Endüstriyel Soğutma Sistemleri ve Teknik Servis</title>
+    <meta name="description" content="Samsun ve çevresinde endüstriyel soğutma sistemleri, meşrubat dolabı tamiri, revizyon ve 7/24 teknik servis hizmetleri. Zero Soğutma ile işletmeniz güvende.">
+    <meta name="keywords" content="endüstriyel soğutma, soğutma sistemleri tamiri, meşrubat dolabı servisi, soğuk hava deposu, Samsun soğutma, endüstriyel dolap revizyonu, 7/24 teknik servis">
+    <meta name="author" content="Zero Soğutma">
+    
+    <!-- Open Graph / Sosyal Medya Paylaşım Etiketleri -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.zerosogutma.com/">
+    <meta property="og:title" content="Zero Soğutma | Profesyonel Endüstriyel Soğutma Servisi">
+    <meta property="og:description" content="İşletmeniz için 7/24 kesintisiz endüstriyel soğutma, bakım ve onarım hizmetleri. 15 yıllık tecrübemizle yanınızdayız.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1200">
+
+    <!-- Fonts ve İkonlar -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS (CDN) ve Özel Konfigürasyon -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'zero-dark': '#0B1121', // İstenilen Koyu Lacivert
+                        'zero-dark-lighter': '#131e3a',
+                        'zero-cyan': '#00E5FF', // Açık Mavi Vurgu
+                        'zero-whatsapp': '#25D366', // WhatsApp Yeşili
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Scrollbar for better aesthetics */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        /* Utility class for text-shadow on hero image */
+        .text-shadow-sm { text-shadow: 1px 1px 2px rgba(0,0,0,0.5); }
+        .text-shadow-md { text-shadow: 2px 2px 4px rgba(0,0,0,0.7); }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- HEADER -->
+    <header class="fixed w-full top-0 z-50 transition-all duration-300 bg-zero-dark/95 backdrop-blur-sm border-b border-slate-800" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-2" aria-label="Zero Soğutma Anasayfa">
+                        <i class="fa-solid fa-snowflake text-zero-cyan text-3xl"></i>
+                        <span class="font-bold text-2xl tracking-tight text-white uppercase">Zero <span class="text-zero-cyan">Soğutma</span></span>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 items-center" aria-label="Ana Menü">
+                    <a href="#hakkimizda" class="text-slate-300 hover:text-zero-cyan font-medium transition-colors">Hakkımızda</a>
+                    <a href="#hizmetlerimiz" class="text-slate-300 hover:text-zero-cyan font-medium transition-colors">Hizmetlerimiz</a>
+                    <a href="#urunler" class="text-slate-300 hover:text-zero-cyan font-medium transition-colors">Ürünler</a>
+                    <a href="#iletisim" class="text-slate-300 hover:text-zero-cyan font-medium transition-colors">İletişim</a>
+                    <a href="tel:+905550000000" class="bg-zero-cyan text-zero-dark px-5 py-2.5 rounded-md font-bold hover:bg-white transition-colors flex items-center gap-2 shadow-[0_0_15px_rgba(0,229,255,0.3)]">
+                        <i class="fa-solid fa-phone"></i> Hemen Ara
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none p-2" aria-label="Menüyü Aç">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-zero-dark border-t border-slate-800 absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-1 shadow-xl">
+                <a href="#hakkimizda" class="block px-3 py-3 text-base font-medium text-slate-300 hover:text-zero-cyan hover:bg-zero-dark-lighter rounded-md transition-colors mobile-link">Hakkımızda</a>
+                <a href="#hizmetlerimiz" class="block px-3 py-3 text-base font-medium text-slate-300 hover:text-zero-cyan hover:bg-zero-dark-lighter rounded-md transition-colors mobile-link">Hizmetlerimiz</a>
+                <a href="#urunler" class="block px-3 py-3 text-base font-medium text-slate-300 hover:text-zero-cyan hover:bg-zero-dark-lighter rounded-md transition-colors mobile-link">Ürünler</a>
+                <a href="#iletisim" class="block px-3 py-3 text-base font-medium text-slate-300 hover:text-zero-cyan hover:bg-zero-dark-lighter rounded-md transition-colors mobile-link">İletişim</a>
+                <a href="tel:+905550000000" class="mt-4 w-full bg-zero-whatsapp text-white px-5 py-3 rounded-md font-bold flex justify-center items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> +90 555 000 00 00
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative pt-32 pb-20 lg:pt-48 lg:pb-40 bg-zero-dark overflow-hidden flex items-center min-h-[85vh]">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1920" 
+                 alt="Endüstriyel Soğutma Sistemleri Tesisatı" 
+                 class="w-full h-full object-cover object-center opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-r from-zero-dark via-zero-dark/80 to-transparent"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zero-cyan/10 border border-zero-cyan/30 text-zero-cyan text-sm font-semibold mb-6 uppercase tracking-wider">
+                    <i class="fa-solid fa-bolt text-xs"></i> 7/24 Kesintisiz Hizmet
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6 text-shadow-md">
+                    Endüstriyel Soğutmada <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-zero-cyan to-blue-400">Güvenilir Çözüm</span> Ortağınız
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 mb-10 text-shadow-sm max-w-2xl leading-relaxed">
+                    İşletmenizin soğutma sistemleri Zero Soğutma ile güvende. Meşrubat dolabı tamiri, endüstriyel soğuk oda kurulumu ve profesyonel revizyon hizmetleriyle işinizi yarı yolda bırakmıyoruz.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:+905550000000" class="inline-flex justify-center items-center bg-zero-whatsapp hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all transform hover:-translate-y-1 shadow-lg shadow-green-500/30">
+                        <i class="fa-solid fa-phone mr-2"></i> Hemen Ara
+                    </a>
+                    <a href="#hizmetlerimiz" class="inline-flex justify-center items-center bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-lg font-bold text-lg transition-all">
+                        Hizmetlerimizi İncele
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST CARDS (Gölge Efektli İstatistikler) -->
+    <section class="relative z-20 -mt-16 sm:-mt-20 px-4 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-xl p-8 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] border border-slate-100 flex items-center gap-6 transform transition-transform hover:-translate-y-1">
+                <div class="bg-blue-50 text-blue-600 w-16 h-16 rounded-full flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-medal text-3xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-slate-800">15+</h3>
+                    <p class="text-slate-500 font-medium text-sm uppercase tracking-wide">Yıllık Tecrübe</p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white rounded-xl p-8 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] border border-slate-100 flex items-center gap-6 transform transition-transform hover:-translate-y-1">
+                <div class="bg-green-50 text-green-500 w-16 h-16 rounded-full flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-users text-3xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-slate-800">5000+</h3>
+                    <p class="text-slate-500 font-medium text-sm uppercase tracking-wide">Mutlu Müşteri</p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white rounded-xl p-8 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.1)] border border-slate-100 flex items-center gap-6 transform transition-transform hover:-translate-y-1">
+                <div class="bg-cyan-50 text-zero-cyan w-16 h-16 rounded-full flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-headset text-3xl"></i>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-slate-800">7/24</h3>
+                    <p class="text-slate-500 font-medium text-sm uppercase tracking-wide">Teknik Destek</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HAKKIMIZDA -->
+    <section id="hakkimizda" class="py-24 bg-slate-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <!-- Görsel Alanı -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-zero-cyan to-blue-500 rounded-2xl transform translate-x-4 translate-y-4 opacity-20"></div>
+                    <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800" 
+                         alt="Endüstriyel buzdolabı ve soğutma sistemi tamiri yapan teknisyen" 
+                         class="relative rounded-2xl shadow-2xl object-cover h-[500px] w-full border-4 border-white">
+                    <div class="absolute -bottom-6 -left-6 bg-zero-dark p-6 rounded-xl shadow-xl flex items-center gap-4">
+                        <i class="fa-solid fa-certificate text-4xl text-zero-cyan"></i>
+                        <div>
+                            <p class="text-white font-bold text-xl">Sertifikalı</p>
+                            <p class="text-slate-400 text-sm">Uzman Kadro</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metin Alanı -->
+                <div>
+                    <h2 class="text-sm font-bold text-zero-cyan tracking-widest uppercase mb-3">Biz Kimiz?</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-6 leading-tight">Soğutma İhtiyaçlarınız İçin Profesyonel Çözümler</h3>
+                    <p class="text-slate-600 text-lg mb-6 leading-relaxed">
+                        <strong>Zero Soğutma</strong> olarak, endüstriyel soğutma sektöründe yılların verdiği tecrübe ile işletmelerin en kritik ihtiyaçlarına yanıt veriyoruz. Marketler, restoranlar, oteller ve endüstriyel tesisler için soğutma sistemleri kurulumu, bakımı ve acil onarımı konusunda uzmanız.
+                    </p>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        Amacımız, ürünlerinizin tazeliğini ve işletmenizin verimliliğini korumak için en yenilikçi ve enerji tasarruflu çözümleri sunmaktır. Arızalara anında müdahale ediyor, iş kaybınızı minimuma indiriyoruz.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span class="text-slate-700 font-medium">Orijinal ve Garantili Yedek Parça Kullanımı</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span class="text-slate-700 font-medium">Hızlı Teşhis ve Yerinde Müdahale</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span class="text-slate-700 font-medium">Uzun Ömürlü Sistem Revizyonları</span>
+                        </li>
+                    </ul>
+
+                    <a href="#iletisim" class="inline-flex items-center gap-2 font-bold text-zero-dark hover:text-zero-cyan transition-colors border-b-2 border-zero-cyan pb-1">
+                        Daha Fazla Bilgi Al <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HİZMETLERİMİZ -->
+    <section id="hizmetlerimiz" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold text-zero-cyan tracking-widest uppercase mb-3">Neler Yapıyoruz?</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-4">Kapsamlı Teknik Servis Hizmetleri</h3>
+                <p class="text-slate-600 text-lg">İşletmenizin türü ne olursa olsun, tüm soğutma cihazlarınız için tam kapsamlı teknik destek sunuyoruz.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-temperature-arrow-down text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Meşrubat Dolabı Tamiri</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Market ve büfelerdeki şişe soğutucuların motor arızaları, gaz dolumu ve termostat değişimleri hızlıca yapılır.</p>
+                    <a href="#iletisim" class="text-sm font-semibold text-slate-800 flex items-center gap-2 group-hover:text-zero-cyan">
+                        Servis İste <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-boxes-stacked text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Soğuk Hava Deposu</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Büyük kapasiteli soğuk hava odalarının projelendirilmesi, kurulumu, pano arızaları ve periyodik bakımları.</p>
+                    <a href="#iletisim" class="text-sm font-semibold text-slate-800 flex items-center gap-2 group-hover:text-zero-cyan">
+                        Detaylı Bilgi <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-wrench text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Sistem Revizyonu</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Eski ve verimsiz çalışan soğutma dolaplarınızın kompresör, kondanser ve iç dizayn yenilemeleri (Revizyon).</p>
+                    <a href="#iletisim" class="text-sm font-semibold text-slate-800 flex items-center gap-2 group-hover:text-zero-cyan">
+                        Teklif Al <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-icicles text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Kasap & Şarküteri Dolapları</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Et ve süt ürünlerinin teşhir edildiği reyon dolaplarının soğutma kayıplarının giderilmesi ve fan değişimleri.</p>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-fan text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Endüstriyel Klima Bakımı</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Fabrika ve üretim alanlarındaki yüksek kapasiteli klimaların ve havalandırma sistemlerinin teknik servisi.</p>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:border-zero-cyan/30 hover:shadow-xl hover:shadow-zero-cyan/5 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-white rounded-lg shadow-sm flex items-center justify-center text-zero-cyan mb-6 group-hover:scale-110 group-hover:bg-zero-cyan group-hover:text-white transition-all">
+                        <i class="fa-solid fa-droplet text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-slate-900 mb-3 group-hover:text-zero-cyan transition-colors">Gaz Şarjı ve Kaçak Tespiti</h4>
+                    <p class="text-slate-600 leading-relaxed mb-6">Sistemdeki soğutucu akışkan (gaz) eksikliklerinin tespiti, azotla kaçak testi ve doğru gramajda gaz dolumu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEDEN BİZ? -->
+    <section class="py-20 bg-zero-dark relative">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 30px 30px;"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-4">Neden Zero Soğutma'yı Seçmelisiniz?</h2>
+                <div class="w-24 h-1 bg-zero-cyan mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-slate-800 rounded-full flex items-center justify-center text-zero-cyan mb-6 border border-slate-700 shadow-[0_0_20px_rgba(0,229,255,0.1)]">
+                        <i class="fa-solid fa-stopwatch text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Hızlı Müdahale</h4>
+                    <p class="text-slate-400">Soğutma sistemlerindeki arızalar bekletilemez. Çağrınızı aldığımız an, en hızlı şekilde adresinize ulaşıyoruz.</p>
+                </div>
+                
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-slate-800 rounded-full flex items-center justify-center text-zero-cyan mb-6 border border-slate-700 shadow-[0_0_20px_rgba(0,229,255,0.1)]">
+                        <i class="fa-solid fa-user-gear text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Uzman Kadro</h4>
+                    <p class="text-slate-400">Tüm teknisyenlerimiz alanında eğitimli, sertifikalı ve en karmaşık soğutma sistemlerine hakim profesyonellerdir.</p>
+                </div>
+
+                <div class="text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-slate-800 rounded-full flex items-center justify-center text-zero-cyan mb-6 border border-slate-700 shadow-[0_0_20px_rgba(0,229,255,0.1)]">
+                        <i class="fa-solid fa-shield-halved text-3xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Garantili İşçilik</h4>
+                    <p class="text-slate-400">Yapılan tüm onarımlar ve değiştirilen yedek parçalar firma garantimiz altındadır. Size güven veriyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAĞAZA / ÜRÜNLER (İkinci El & Sıfır) -->
+    <section id="urunler" class="py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <h2 class="text-sm font-bold text-zero-cyan tracking-widest uppercase mb-3">Satış & Revizyon</h2>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Endüstriyel Dolaplar</h3>
+                </div>
+                <p class="text-slate-600 max-w-md">Revizyonu yapılmış, garantili ikinci el veya sıfır endüstriyel soğutma dolaplarımız için bizimle iletişime geçin.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-100 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&q=80&w=600" 
+                             alt="Revizyonlu Çift Kapılı Meşrubat Dolabı" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute top-4 right-4 bg-yellow-400 text-yellow-900 text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">
+                            Revizyonlu
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Çift Kapılı Meşrubat Dolabı</h4>
+                        <p class="text-slate-500 text-sm mb-4">Tamamen yenilenmiş, LED aydınlatmalı, düşük enerji tüketimli.</p>
+                        <a href="https://wa.me/905550000000?text=Merhaba,%20Çift%20Kapılı%20Meşrubat%20Dolabı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="w-full block text-center bg-zero-whatsapp hover:bg-green-600 text-white font-semibold py-2.5 rounded-lg transition-colors">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp ile Sor
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-100 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&q=80&w=600" 
+                             alt="Endüstriyel Mutfak Hazırlık Dolabı" 
+                             class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Paslanmaz Hazırlık Dolabı</h4>
+                        <p class="text-slate-500 text-sm mb-4">Restoran mutfakları için, +4 derece, 3 kapılı endüstriyel tezgah.</p>
+                        <a href="https://wa.me/905550000000?text=Merhaba,%20Paslanmaz%20Hazırlık%20Dolabı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="w-full block text-center bg-zero-whatsapp hover:bg-green-600 text-white font-semibold py-2.5 rounded-lg transition-colors">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp ile Sor
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-100 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <!-- Placeholder for Deep Freezer -->
+                        <div class="w-full h-full bg-slate-200 flex items-center justify-center">
+                            <i class="fa-solid fa-snowflake text-slate-400 text-6xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Sürgülü Uğur Derin Dondurucu</h4>
+                        <p class="text-slate-500 text-sm mb-4">Market tipi, dondurma ve donuk ürün muhafazası için uygun.</p>
+                        <a href="https://wa.me/905550000000?text=Merhaba,%20Derin%20Dondurucu%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="w-full block text-center bg-zero-whatsapp hover:bg-green-600 text-white font-semibold py-2.5 rounded-lg transition-colors">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp ile Sor
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-slate-100 group">
+                    <div class="h-56 overflow-hidden relative">
+                        <!-- Placeholder for Showcase Cooler -->
+                         <div class="w-full h-full bg-slate-200 flex items-center justify-center">
+                            <i class="fa-solid fa-cake-candles text-slate-400 text-6xl"></i>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Pasta Teşhir Dolabı</h4>
+                        <p class="text-slate-500 text-sm mb-4">Pastaneler için bombeli camlı, nem kontrollü şık tasarım.</p>
+                        <a href="https://wa.me/905550000000?text=Merhaba,%20Pasta%20Teşhir%20Dolabı%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="w-full block text-center bg-zero-whatsapp hover:bg-green-600 text-white font-semibold py-2.5 rounded-lg transition-colors">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp ile Sor
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="iletisim" class="bg-[#050812] text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-6" aria-label="Zero Soğutma Footer Logo">
+                        <i class="fa-solid fa-snowflake text-zero-cyan text-2xl"></i>
+                        <span class="font-bold text-xl tracking-tight text-white uppercase">Zero <span class="text-zero-cyan">Soğutma</span></span>
+                    </a>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        Endüstriyel soğutma sistemleri teknik servisi olarak, Samsun ve çevre illerde 7/24 kesintisiz, profesyonel ve garantili hizmet sunuyoruz.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-zero-cyan hover:text-white transition-colors" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-300 hover:bg-zero-cyan hover:text-white transition-colors" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hızlı Linkler -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 text-lg">Hızlı Linkler</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="#hero" class="hover:text-zero-cyan transition-colors">Anasayfa</a></li>
+                        <li><a href="#hakkimizda" class="hover:text-zero-cyan transition-colors">Hakkımızda</a></li>
+                        <li><a href="#hizmetlerimiz" class="hover:text-zero-cyan transition-colors">Hizmetlerimiz</a></li>
+                        <li><a href="#urunler" class="hover:text-zero-cyan transition-colors">Satılık Ürünler</a></li>
+                    </ul>
+                </div>
+
+                <!-- İletişim -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 text-lg">İletişim Bilgileri</h4>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-zero-cyan mt-1"></i>
+                            <span>Örnek Sanayi Sitesi, 5. Cadde No: 12<br>Tekkeköy / Samsun</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-zero-cyan"></i>
+                            <a href="tel:+905550000000" class="hover:text-white transition-colors">+90 555 000 00 00</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-zero-cyan"></i>
+                            <a href="mailto:info@zerosogutma.com" class="hover:text-white transition-colors">info@zerosogutma.com</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Çalışma Saatleri -->
+                <div>
+                    <h4 class="text-white font-bold mb-6 text-lg">Çalışma Saatleri</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between border-b border-slate-800 pb-2">
+                            <span>Pazartesi - Cumartesi:</span>
+                            <span class="text-white">08:30 - 19:00</span>
+                        </li>
+                        <li class="flex justify-between pt-2">
+                            <span>Acil Servis:</span>
+                            <span class="text-zero-cyan font-bold">7/24 Açık</span>
+                        </li>
+                    </ul>
+                    <div class="mt-6 p-4 bg-slate-800/50 rounded-lg border border-slate-700/50">
+                        <p class="text-xs text-slate-400">
+                            * Mesai saatleri dışında oluşan arızalar için lütfen nöbetçi acil servis hattımızı arayınız.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="pt-8 border-t border-slate-800 text-center text-sm text-slate-500 flex justify-center items-center">
+                <p>&copy; 2026 Zero Soğutma Sistemleri. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GLOBAL WHATSAPP BUTONU (Sabit) -->
+    <a href="https://wa.me/905550000000?text=Merhaba,%20web%20sitenizden%20ulaşıyorum.%20Teknik%20servis%20talebinde%20bulunmak%20istiyorum." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 lg:bottom-10 lg:right-10 bg-zero-whatsapp text-white w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_4px_20px_rgba(37,211,102,0.5)] z-50 hover:scale-110 hover:shadow-[0_4px_25px_rgba(37,211,102,0.7)] transition-all duration-300"
+       aria-label="WhatsApp ile İletişime Geç">
+        <i class="fa-brands fa-whatsapp"></i>
+        <!-- Ping Animation -->
+        <span class="absolute inline-flex h-full w-full rounded-full bg-zero-whatsapp opacity-20 animate-ping z-[-1]"></span>
+    </a>
+
+    <!-- JAVASCRIPT: Interaktivite ve Mobil Menü -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navbar = document.getElementById('navbar');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            // Mobile Menu Toggle Logic
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                
+                // İkon değişimi (Hamburger <-> Çarpı)
+                const icon = mobileMenuBtn.querySelector('i');
+                if (mobileMenu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-xmark');
+                }
+            });
+
+            // Close mobile menu when a link is clicked
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    const icon = mobileMenuBtn.querySelector('i');
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                });
+            });
+
+            // Navbar Scroll Effect (Küçülme ve gölge)
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 20) {
+                    navbar.classList.add('py-0', 'shadow-md');
+                    navbar.classList.remove('py-2');
+                } else {
+                    navbar.classList.remove('py-0', 'shadow-md');
+                    navbar.classList.add('py-2');
+                }
+            });
+            
+            // Initial check for scroll position on load
+            if (window.scrollY > 20) {
+                navbar.classList.add('py-0', 'shadow-md');
+                navbar.classList.remove('py-2');
+            }
+        });
+    </script>
+</body>
+</html>
